@@ -21,7 +21,7 @@
 
 
 <link rel="icon" href="assets/images/primznews-logo.svg">
-<link rel="stylesheet" href="assets/css/legal.css?v=20261114b">
+<link rel="stylesheet" href="assets/css/legal.css?v=20261225editor">
 <script defer src="assets/js/analytics.js?v=20261114b"></script>
 <title>Editorial Policy | PrimezNews</title>
 <meta name="description" content="PrimezNews editorial policy: sourcing, bylines, corrections, advertisements and privacy in our Punjab news reporting.">
@@ -77,7 +77,7 @@
   <p><span data-info-lang="pa">ਪ੍ਰਤੀਕਾਤਮਕ ਜਾਂ ਤਿਆਰ ਕੀਤੀਆਂ ਤਸਵੀਰਾਂ ਦੀ ਪਛਾਣ ਦੱਸੀ ਜਾਂਦੀ ਹੈ। ਨਾਬਾਲਗਾਂ ਜਾਂ ਅਪਰਾਧ ਪੀੜਤਾਂ ਸਮੇਤ ਕਿਸੇ ਦੀ ਇੱਜ਼ਤ ਜਾਂ ਸੁਰੱਖਿਆ ਨੂੰ ਨੁਕਸਾਨ ਪਹੁੰਚਾ ਸਕਣ ਵਾਲੇ ਵੇਰਵਿਆਂ ਅਤੇ ਤਸਵੀਰਾਂ ਦੀ ਪ੍ਰਕਾਸ਼ਨ ਤੋਂ ਪਹਿਲਾਂ ਸਮੀਖਿਆ ਹੁੰਦੀ ਹੈ।</span><span data-info-lang="hi">प्रतीकात्मक या निर्मित तस्वीरों की पहचान दी जाती है। नाबालिगों और अपराध पीड़ितों समेत किसी की गरिमा या सुरक्षा को प्रभावित करने वाली तस्वीरों और विवरणों की प्रकाशन से पहले समीक्षा होती है।</span><span data-info-lang="en">Illustrative or generated images are identified as such. Images and details that could harm the dignity or safety of individuals, including minors and victims of crime, are reviewed before publication.</span></p>
 
   <h2><span data-info-lang="pa">ਸੰਪਾਦਕ ਦੀ ਜ਼ਿੰਮੇਵਾਰੀ</span><span data-info-lang="hi">संपादक की ज़िम्मेदारी</span><span data-info-lang="en">Editor's responsibility</span></h2>
-  <p><span data-info-lang="pa">PrimezNews ਦੀ ਸੰਪਾਦਕੀ ਸਮੱਗਰੀ ਲਈ ਸੰਪਾਦਕ ਜ਼ਿੰਮੇਵਾਰ ਹੈ। ਨਾਮ: ਗੁਰਲਾਲ ਸਿੰਘ</span><span data-info-lang="hi">PrimezNews की संपादकीय सामग्री के लिए संपादक ज़िम्मेदार हैं। नाम: गुरलाल सिंह</span><span data-info-lang="en">The editor, Gurlal Singh, is responsible for the editorial content of PrimezNews.</span></p>
+  <p><span data-info-lang="pa">PrimezNews ਦੀ ਸੰਪਾਦਕੀ ਸਮੱਗਰੀ ਲਈ ਸੰਪਾਦਕ ਜ਼ਿੰਮੇਵਾਰ ਹੈ। ਨਾਮ: <strong class="editor-name">ਗੁਰਲਾਲ ਸਿੰਘ</strong></span><span data-info-lang="hi">PrimezNews की संपादकीय सामग्री के लिए संपादक ज़िम्मेदार हैं। नाम: <strong class="editor-name">गुरलाल सिंह</strong></span><span data-info-lang="en">The editor, <strong class="editor-name">Gurlal Singh</strong>, is responsible for the editorial content of PrimezNews.</span></p>
 
   <p class="notice"><span data-info-lang="pa">ਆਖ਼ਰੀ ਸੋਧ: 27 November 2026। ਇਸ ਨੀਤੀ ਦੀ ਸਮੇਂ-ਸਮੇਂ ’ਤੇ ਸਮੀਖਿਆ ਹੁੰਦੀ ਹੈ।</span><span data-info-lang="hi">अंतिम बदलाव: 27 November 2026। इस नीति की समय-समय पर समीक्षा होती है।</span><span data-info-lang="en">Last updated: 27 November 2026. This policy is reviewed periodically.</span></p>
 </main>
